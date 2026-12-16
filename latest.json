@@ -1,11 +1,11 @@
 {
-  "version": "0.4.1",
-  "notes": "Kontor 0.4.1",
-  "pub_date": "2026-12-16T17:44:47Z",
+  "version": "0.4.2",
+  "notes": "Kontor 0.4.2",
+  "pub_date": "2026-12-16T17:53:24Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSS9hbW1aMmpLdkFENk9RK0JrZVVYVEx5UTNxUGsyM3JRTVlNY1htYzJJd3VETFl2QklOaXI3K3FrQWhUZHJjYVphSml0TVVCbEhPdlAxU2VESjdTRjZ3VDFQTHVjRFFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDQzMDc5CWZpbGU6S29udG9yXzAuNC4xX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjQuMQo4OXZPZkF6RTYwaFE4eXc2QzdZVDk0akVKMXFId001WGgxN0NFTkgzaExLTmdVN2Z3NXNPNHRzTFVJNGppMjUxR2hnWlg3cmlSYWdubDd6ZEZpejdDdz09Cg==",
-      "url": "https://raw.githubusercontent.com/eliasxhr/kontor-windows-updates/main/v0.4.1/Kontor_0.4.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSS9hbW1aMmpLdkJWUk9ITVRrMDgxVTA0dWwrR2FOV0hyN2k3c0V2SzVoaXhaTnpHNEo2anpVYU1iSFJhNlF4SU83SkYzVGQwQ1ZTaHIxeFl3NEZ2VldmNmhtVU9WK1FjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDQzNTk1CWZpbGU6S29udG9yXzAuNC4yX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjQuMgoxR1MvVlJWTitPZEcvMlNSUzhUVWo4REZDUVlGTExHRUpROHJCNGRvcFlJSnhrZjJyNzJ2NUlhZWQ5cStMSnM1T1hRdmoxNWhpUk4rdUxxV3RML2JDQT09Cg==",
+      "url": "https://raw.githubusercontent.com/eliasxhr/kontor-windows-updates/main/v0.4.2/Kontor_0.4.2_x64-setup.exe"
     }
   }
 }
